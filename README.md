@@ -21,6 +21,9 @@
   <img src="https://img.shields.io/badge/Backend-Spring%20Boot-0D1117?style=flat-square&logo=springboot&logoColor=38BDF8&labelColor=161B22" alt="Spring Boot Backend Development" />
   <img src="https://img.shields.io/badge/Cloud-AWS-0D1117?style=flat-square&logo=amazonwebservices&logoColor=38BDF8&labelColor=161B22" alt="AWS Cloud" />
   <img src="https://img.shields.io/badge/Andhra%20Pradesh-India-0D1117?style=flat-square&labelColor=161B22" alt="Andhra Pradesh, India" />
+  <a href="https://jitendra-gopi-bellamkonda.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-0D1117?style=flat-square&logo=vercel&logoColor=38BDF8&labelColor=161B22" alt="Live Portfolio Website" />
+  </a>
 </p>
 
 <p align="center">
@@ -248,9 +251,15 @@ A React-based portfolio presenting my **projects, technical skills, education, a
 
 **Stack:** `React` `JavaScript` `HTML5` `CSS3` `Vite`
 
-<a href="https://github.com/BellamkondaJitendraGopi?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore Portfolio Repositories" />
-</a>
+<p>
+  <a href="https://jitendra-gopi-bellamkonda.vercel.app/">
+    <img src="https://img.shields.io/badge/Live_Demo-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="View Live Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/BellamkondaJitendraGopi/MyPortfolio">
+    <img src="https://img.shields.io/badge/View_Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Portfolio Repository" />
+  </a>
+</p>
 
 ---
 
@@ -310,10 +319,18 @@ A React-based portfolio presenting my **projects, technical skills, education, a
 ## Connect
 
 <p align="center">
-  Interested in my projects or technical work? Explore my repositories and coding profiles.
+  Interested in my projects or technical work? Explore my portfolio, repositories, and coding profiles.
 </p>
 
 <p align="center">
+  <a href="https://jitendra-gopi-bellamkonda.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="Portfolio Website" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/bellamkonda-jitendra-gopi">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn Profile" />
+  </a>
+  &nbsp;
   <a href="https://github.com/BellamkondaJitendraGopi">
     <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub Profile" />
   </a>
