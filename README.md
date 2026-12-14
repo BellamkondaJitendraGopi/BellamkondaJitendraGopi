@@ -215,13 +215,13 @@ A centralized placement management application connecting **students, recruiters
 
 **Stack:** `Java` `Spring Boot` `REST APIs` `MySQL` `React` `JavaScript` `HTML` `CSS`
 
-<a href="https://github.com/BellamkondaJitendraGopi?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore CampusConnect Repositories" />
+<a href="https://github.com/BellamkondaJitendraGopi/CampusConnect-Placement_Management_System">
+  <img src="https://img.shields.io/badge/View_Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View CampusConnect Repository" />
 </a>
 
 ---
 
-### 03 / ArtVista
+### 03 / ArtVerse
 #### Online Art Gallery Platform
 
 A team-based full-stack project for showcasing and exploring artwork through a digital gallery.
@@ -233,8 +233,8 @@ A team-based full-stack project for showcasing and exploring artwork through a d
 
 **Stack:** `React` `Java` `Spring Boot` `MySQL` `JavaScript` `HTML` `CSS`
 
-<a href="https://github.com/BellamkondaJitendraGopi?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_Repositories-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="Explore ArtVista Repositories" />
+<a href="https://github.com/BellamkondaJitendraGopi/JFSDArtVerse">
+  <img src="https://img.shields.io/badge/View_Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View ArtVerse Repository" />
 </a>
 
 ---
@@ -256,13 +256,12 @@ A React-based portfolio presenting my **projects, technical skills, education, a
     <img src="https://img.shields.io/badge/Live_Demo-0D1117?style=for-the-badge&logo=vercel&logoColor=38BDF8" alt="View Live Portfolio" />
   </a>
   &nbsp;
-  <a href="https://github.com/BellamkondaJitendraGopi/MyPortfolio">
+  <a href="https://github.com/BellamkondaJitendraGopi/BellamkondaJitendraGopi">
     <img src="https://img.shields.io/badge/View_Repository-0D1117?style=for-the-badge&logo=github&logoColor=38BDF8" alt="View Portfolio Repository" />
   </a>
 </p>
 
 ---
-
 ## Certifications
 
 - **AWS Certified Cloud Practitioner**
